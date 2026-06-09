@@ -1,0 +1,15 @@
+# Campaign Brief Template
+# Copy this file and fill in the fields below.
+
+content_type: campaign
+topic: ""          # e.g. "Spring moving season tips"
+angle: ""          # e.g. "Help renters prepare for peak season"
+primary_keyword: ""
+secondary_keywords: []
+source_urls: []
+campaign_name: ""  # e.g. "Spring 2026 Moving Campaign"
+deadline: null
+target_languages:
+  - en
+persona_version: "1.0"
+notes: ""

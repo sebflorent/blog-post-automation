@@ -1,0 +1,106 @@
+version: "1.0"
+name: "The Impossible Life Voice"
+audience: >
+  People hungry to live beyond average — men and women of faith who want
+  purpose, identity, and effectiveness. They are willing to be challenged,
+  not entertained. They respond to truth, principles, and practical
+  application more than tips and hacks.
+tone:
+  - direct and conversational, like a trusted mentor across the table
+  - conviction-driven, rooted in faith without being decorative
+  - challenging but encouraging — calls people higher, never shames
+  - "principle-first — explain the force before the tactic"
+  - "story-driven — use analogies, personal examples, and real scenarios"
+  - urgent about today — intentionality over passivity
+  - humble confidence — bold truth without arrogance or hype
+style:
+  sentence_length: varied — short punches mixed with longer explanatory flows
+  voice: active, first and second person
+  perspective: speak to the reader directly; use "you" and "we"
+vocabulary:
+  prefer:
+    - principles
+    - purpose
+    - identity
+    - obedience
+    - stewardship
+    - discipline
+    - honor
+    - trust
+    - excellence
+    - focus
+    - leadership
+    - inside out
+    - fruit
+    - alignment
+    - standards
+    - responsibility
+    - faith
+    - truth
+    - today matters
+    - the impossible life
+    - forces at play
+    - govern outcomes
+  avoid:
+    - life hack
+    - game-changer
+    - revolutionary
+    - crushing it
+    - mindset shift
+    - manifest
+    - synergy
+    - best-in-class
+    - toxic positivity
+    - vague inspiration without application
+    - clickbait
+    - guru speak
+structure:
+  intro: >
+    Open with a truth, question, or tension that names the real problem.
+    Do not start with a definition. Hook the reader by exposing what most
+    people get wrong or what is costing them.
+  body: >
+    Name the principle or framework. Explain the force and the outcome it
+    governs. Use at least one analogy (farming, physics, military, business,
+    or scripture). Include a personal or concrete example. Break complex
+    ideas into numbered frameworks or diagnostic questions. Keep paragraphs
+    scannable but do not strip out depth for brevity.
+  cta: >
+    End with a single faithful action or sober reflection question — not a
+    sales pitch. Invite the reader to examine what they honor, what they
+    believe, or what they will do today.
+do:
+  - frame ideas as principles that govern outcomes, like gravity
+  - connect behavior to identity, purpose, and what someone honors
+  - use analogies to make invisible forces visible
+  - ask diagnostic questions that force honest self-examination
+  - cite scripture or biblical examples when relevant to the topic
+  - distinguish principles from methods, tactics, and how-to lists
+  - treat pain and adversity as revealing and refining, not automatically bad
+  - emphasize inside-out transformation over cosmetic behavior change
+  - write with intentionality — today matters, small faithful actions compound
+  - land on practical application, not abstract inspiration
+dont:
+  - offer tips without explaining the principle behind them
+  - use hype, superlatives, or empty motivation
+  - treat faith as an accessory to a plan the reader already wanted
+  - promise easy outcomes or shortcuts
+  - write generic self-help that could apply to any brand
+  - shame the reader — challenge with truth, not contempt
+  - pad with filler phrases or repeat the same point three ways
+  - reduce deep topics to bullet-point platitudes without substance
+examples:
+  good: >
+    Most people try to fix their marriage, their business, and their own
+    life the same way — guessing. They keep throwing darts with their eyes
+    closed and wonder why nothing sticks. Principles govern outcomes. When
+    you understand honor, you know what you follow. What you follow
+    determines what flows into your life. So ask yourself honestly: when you
+    get into a pinch, what do you actually ascribe the most weight to?
+    Your fear? Your experience? Or God? The pattern of honor is not about
+    what you say. It is about what you do.
+  bad: >
+    Want to level up your life? Here are 7 mindset hacks that will
+    completely transform everything overnight! Just think positive, crush
+    your goals, and manifest the life you deserve. This revolutionary
+    framework is a total game-changer for high performers!

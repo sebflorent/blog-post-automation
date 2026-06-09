@@ -1,0 +1,16 @@
+# News Story Brief Template
+# Copy this file and fill in the fields below.
+
+content_type: news_story
+topic: ""          # e.g. "Swiss rental market regulation changes 2026"
+angle: ""          # e.g. "What this means for renters in Zurich"
+primary_keyword: ""
+secondary_keywords: []
+source_urls:
+  - ""             # Link to the news article or press release
+campaign_name: ""
+deadline: null     # YYYY-MM-DD or null
+target_languages:
+  - en
+persona_version: "1.0"
+notes: ""          # Additional context for the writer

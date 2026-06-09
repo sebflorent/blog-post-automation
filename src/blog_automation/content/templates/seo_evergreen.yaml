@@ -1,0 +1,16 @@
+# SEO Evergreen Brief Template
+# Copy this file and fill in the fields below.
+
+content_type: seo_evergreen
+topic: ""          # e.g. "How to find an apartment in Geneva"
+angle: ""          # e.g. "Step-by-step guide for first-time renters"
+primary_keyword: ""  # e.g. "apartment geneva"
+secondary_keywords:
+  - ""             # e.g. "rent geneva", "geneva housing"
+source_urls: []
+campaign_name: ""
+deadline: null
+target_languages:
+  - en
+persona_version: "1.0"
+notes: ""

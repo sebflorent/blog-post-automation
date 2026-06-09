@@ -1,0 +1,15 @@
+content_type: news_story
+topic: "Zurich rental prices rise in Q1 2026"
+angle: "What renters should know about district-level changes"
+primary_keyword: "zurich rent prices"
+secondary_keywords:
+  - "zurich apartment rent"
+  - "rental market switzerland"
+source_urls:
+  - "https://example.com/news/zurich-rents-q1-2026"
+campaign_name: ""
+deadline: null
+target_languages:
+  - en
+persona_version: "1.0"
+notes: "Use SMG Q1 2026 market data for statistics."

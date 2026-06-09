@@ -1,0 +1,15 @@
+# Data Story Brief Template
+# Copy this file and fill in the fields below.
+
+content_type: data_story
+topic: ""          # e.g. "Zurich rental prices Q1 2026"
+angle: ""          # e.g. "District-by-district breakdown"
+primary_keyword: ""
+secondary_keywords: []
+source_urls: []
+campaign_name: ""
+deadline: null
+target_languages:
+  - en
+persona_version: "1.0"
+notes: ""          # Describe the dataset, time range, and key metrics
